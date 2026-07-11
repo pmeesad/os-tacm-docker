@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "OS-TACM Docker: Open-Source Trustworthy AI Crop Management Reference Implementation"
+message: "If you use this demonstration project, please cite it."
+type: software
+authors:
+  - family-names: Meesad
+    given-names: Phayung
+version: 0.1.0
+date-released: 2026-07-11
+license: MIT

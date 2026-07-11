@@ -1,0 +1,10 @@
+[project]
+name = "os-tacm-docker"
+version = "0.1.0"
+description = "Open-Source Trustworthy AI Crop Management reference implementation"
+authors = [{name = "Phayung Meesad"}]
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
